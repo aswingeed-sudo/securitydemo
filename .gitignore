@@ -31,3 +31,5 @@ build/
 
 ### VS Code ###
 .vscode/
+# H2 / local database files
+*.mv.db
