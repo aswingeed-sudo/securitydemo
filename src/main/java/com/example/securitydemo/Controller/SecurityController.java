@@ -88,8 +88,8 @@ public class SecurityController {
 
         // 6️⃣ Build response DTO
         ResponseRequest response = new ResponseRequest(
-                userDetails.getUsername(),
-                jwtToken,
+                jwtToken,                    // ✅ token first
+                userDetails.getUsername(),   // ✅ username second
                 roles
         );
 
