@@ -33,7 +33,7 @@ public class SecurityController {
     // ✅ Health check
     @GetMapping("/test")
     public String test() {
-        return "Application is running fine ✅";
+        return "Now  AApplication is running fine ✅";
     }
 
     // 🔒 Secured endpoint
